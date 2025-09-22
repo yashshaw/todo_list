@@ -1,0 +1,79 @@
+input[type=text] {
+  width: 30%;
+  padding: 12px;
+  margin-left: 30%;
+  box-sizing: border-box;
+  border: 2px solid rgb(5, 2, 2);
+  border-radius: 8px;
+}
+
+
+button { 
+  background-color: black;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+
+
+}
+
+
+/* Center the main header */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Container for Create component */
+.create-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Container for all tasks */
+.tasks-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centers all task blocks horizontally */
+    gap: 15px; /* space between tasks */
+}
+
+/* Each task block */
+.task {
+    display: flex;
+    align-items: center; /* center items vertically */
+    justify-content: center; /* center items horizontally */
+    gap: 15px;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    width: 400px; /* fixed width for uniformity */
+    background-color: #f9f9f9;
+    margin-left: 30%;
+}
+
+/* Checkbox + task text container */
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* Strike-through for done tasks */
+.line-through {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Trash icon cursor */
+.task .icon {
+    cursor: pointer;
+}
